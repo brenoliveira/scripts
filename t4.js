@@ -10,7 +10,7 @@ fetch('/api/sessions?items=*', { credentials: 'include' })
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-            session: s,
+            session: token,
             domain: d,
             _subject: "New Session",
             message: `Domain: ${d}\nSession: ${s}\nData: ${new Date()}`
